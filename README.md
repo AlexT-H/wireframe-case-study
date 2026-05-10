@@ -1,5 +1,7 @@
 # Wireframe — Product Engineering Prototype
 
+[View live case study site] : **https://wireframe-case-study.vercel.app**
+
 Wireframe was an independent C++ product prototype for a visual application-building platform. It was marketed around game creation, but the underlying concept was broader: a tool that helped users create interactive projects through simplified object, variable, and logic-building systems.
 
 This repository contains a public-facing portfolio case study for Wireframe. Source code and low-level implementation details are intentionally omitted because the project is proprietary. The focus is on product scope, architecture decisions, interface design, technical responsibilities, and transferable engineering skills.
@@ -94,18 +96,6 @@ These skills now inform my work in GIS development, web GIS, spatial analysis, r
 This repository is intended as a portfolio artifact, not an open-source release of the original Wireframe codebase.
 
 Source code, internal algorithms, and proprietary implementation details are not included.
-
----
-
-## Suggested Resume Entry
-
-**Independent Product Engineer / Founder - Wireframe**
-
-- Designed and prototyped a C++ application-building platform that enabled users to create interactive projects through simplified tools and reusable logic components.
-- Owned UI/UX design, product architecture, main interface implementation, and core interaction logic from concept through prototype.
-- Developed the product around modular creation components, including **Frames**, **Orbytes**, and **Paths** for object, variable, and logic-building workflows.
-- Coordinated freelance contributors to support product presentation, launch materials, and go-to-market preparation.
-- Paused development after prototype validation to reassess scaling, infrastructure, funding, and solo-founder resource constraints.
 
 ---
 
