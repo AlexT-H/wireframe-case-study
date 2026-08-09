@@ -1,4 +1,4 @@
-# Wireframe — Product Engineering Prototype
+# Wireframe - Product Engineering Prototype
 
 [View live case study site] : **https://wireframe-case-study.vercel.app**
 
